@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Visualizar Boletim</title>
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <span class="brand">Boletim BNCC</span>
+    <a href="index.html">Home</a>
+    <a href="inserir-notas.html">Inserir-Notas</a>
+    <a href="visualizar-boletim.html">Visualizar-Boletim</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Visualizar boletim</h1>
+    <p>Selecione o aluno e clique para gerar o gráfico de degraus (altura = nota, cor = objetivo).</p>
+
+    <div class="row">
+      <div>
+        <label>Aluno</label>
+        <select id="selAluno"></select>
+      </div>
+      <div>
+        <label>&nbsp;</label>
+        <button id="btnGerar">Gerar gráfico</button>
+      </div>
+    </div>
+
+    <div id="areaGrafico" style="margin-top:14px"></div>
+    <div id="legenda" class="legend"></div>
+
+    <div class="note small" style="margin-top:12px">
+      Dica: se não aparecer aluno/notas, primeiro cadastre e lance notas em <b>Inserir-Notas</b>.
+    </div>
+  </section>
+</main>
+
+<script type="module" src="assets/app-visualizar.js"></script>
+</body>
+</html>
